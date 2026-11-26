@@ -35,7 +35,7 @@
    29. ABOUT PAGE ENHANCED
    30. O&M TECHNOLOGIES PAGE
    31. OUR CLIENTS PAGE
-   32. WEATHER MONITORING SYSTEM (WMS) PAGE
+   32. WEATHER MONITORING SYSTEM (deliverybot) PAGE
    
    33. RESPONSIVE STYLES (COMPLETE)
 ========================================= */
@@ -2073,7 +2073,7 @@ select {
 }
 
 /* =========================================
-   32. WEATHER MONITORING SYSTEM (WMS) PAGE
+   32. WEATHER MONITORING SYSTEM (deliverybot) PAGE
 ========================================= */
 .sensor-grid {
   display: grid;
@@ -2811,35 +2811,35 @@ select {
     margin-top: 10px;
   }
 }
-.wms-section {
+.deliverybot-section {
   padding: 80px 0;
 }
 
-.wms-grid {
+.deliverybot-grid {
   display: grid;
   grid-template-columns: 1.1fr 0.9fr;
   gap: 60px;
   align-items: center;
 }
 
-.wms-content h1 {
+.deliverybot-content h1 {
   margin: 20px 0;
   font-size: 3rem;
   line-height: 1.2;
 }
 
-.wms-content p {
+.deliverybot-content p {
   font-size: 1.1rem;
   line-height: 1.8;
   color: #666;
   max-width: 700px;
 }
 
-.wms-image {
+.deliverybot-image {
   text-align: center;
 }
 
-.wms-image img {
+.deliverybot-image img {
   width: 100%;
   max-width: 500px;
   height: auto;
@@ -2849,26 +2849,26 @@ select {
   transition: 0.4s ease;
 }
 
-.wms-image img:hover {
+.deliverybot-image img:hover {
   transform: translateY(-8px);
 }
 
 /* Mobile */
 @media (max-width: 992px) {
-  .wms-grid {
+  .deliverybot-grid {
     grid-template-columns: 1fr;
     text-align: center;
   }
 
-  .wms-content p {
+  .deliverybot-content p {
     max-width: 100%;
   }
 
-  .wms-content h1 {
+  .deliverybot-content h1 {
     font-size: 2.2rem;
   }
 
-  .wms-image {
+  .deliverybot-image {
     order: -1;
   }
 }
