@@ -146,7 +146,7 @@ document.addEventListener("DOMContentLoaded", () => {
     "Security Robots",
     "Thermography Drones",
     "Inspection Drones",
-    "Weather Monitoring System",
+    "SunClean DeliveryBot",
   ];
 
   let currentProduct = 0;
@@ -181,7 +181,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
   function startProductSlider() {
     if (productInterval) clearInterval(productInterval);
-    productInterval = setInterval(nextProductSlide, 7000);
+    productInterval = setInterval(nextProductSlide, 3000);
   }
 
   function resetProductSlider() {
